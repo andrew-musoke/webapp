@@ -1,2 +1,2 @@
 # Webapp
-My webapp is able to make bookings
+My webapp is able to make bookings.
