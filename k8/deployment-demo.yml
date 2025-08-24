@@ -1,0 +1,26 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: my-app-deployment
+  namespace: rpmusanze
+  labels:
+    app: my-app
+spec:
+  replicas: 0
+  selector:
+    matchLabels:
+      app: my-app
+  template:
+    metadata:
+      labels:
+        app: my-app
+    spec:
+      containers:
+      - name: my-app-container1
+        image: nginx:1.25
+        ports:
+        - containerPort: 80
+      - name: my-app-container2
+        image: crccheck/hello-world
+        ports:
+        - containerPort: 90
